@@ -1,6 +1,6 @@
 {
 	"name": "osmotic-plugin-csv",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "osmotic plugin that exports scraped rows to CSV files, streamed to disk and Excel-friendly by default",
 	"keywords": [
 		"osmotic-plugin",
@@ -35,7 +35,7 @@
 		"format:check": "prettier --check ."
 	},
 	"peerDependencies": {
-		"osmotic": "^3.0.0"
+		"osmotic": "^3.0.0 || ^4.0.0"
 	},
 	"devDependencies": {
 		"@types/node": "^24.19.2",
